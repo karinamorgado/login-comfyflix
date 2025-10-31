@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(216, 226, 220, 0.733);
+        
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    height: 100vh;
+}
+
+.logo-comfy{
+    padding-bottom: 20vh;
+    display: flex;
+    justify-content:center;
+
+    img {
+        max-width: 70px; 
+        max-height: 80px;
+        width: 100%;
+        padding-top: 5px;
+    }
+
+    h1 {
+        cursor: auto;
+        color:#3b0d4f;
+        font-family: "Pacifico", cursive;
+        font-size:30px;
+        padding:20px 13px;
+        text-decoration:none;
+        text-shadow:0px 1px 0px #e1e2ed;
+    }
+
+}
+       
+.foto-inicial{
+    width: 100%;
+    padding: 50px 50px 50px 20px;
+        
+}
+
+.urso{
+    max-width: 40vw;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.lado-direito{
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid rgba(206, 190, 202, 0.76);
+}
+
+.formulario{
+    text-align: center;
+    color: #3b0d4f; 
+    width: 50vw;
+    height: 30vh;
+    font-family: "Arimo", sans-serif;
+    border: 2px solid rgba(206, 190, 202, 0.76);
+    border-radius: 6px;
+    height: fit-content;
+    
+}
+
+.formulario h1{
+   padding-bottom: 50px;
+}
+
+.formulario p{
+   padding-bottom: 20px;
+
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    font-family: "Arimo", sans-serif;
+    color: #3b0d4f; 
+    
+    width: 30vh;
+    border: 2px solid rgba(206, 190, 202, 0.76);
+}
+
+input{
+    padding: 0.7rem;
+    background-color: rgba(206, 190, 202, 0.349);
+    border: #3b0d4f solid 1px;
+    border-radius: 10px;
+    outline: none;    
+}
+
+label{
+    padding-bottom: 2px;
+    padding-top: 7px;
+
+}
+
+button{
+    width: 50%;
+    justify-items: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    padding: 10px;
+    background-color: rgba(206, 190, 202, 0.349) ;
+    color:#3b0d4f; 
+    font-weight: 600;    
+    border: #3b0d4f98 solid 1px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    &:hover{
+        background-color: rgba(192, 156, 183, 0.349) 
+    }
+}
+
+.rodape{
+    font-family: "Arimo", sans-serif;
+    font-weight: 200;
+    font-size: small;
+    align-items: flex-end;
+}
+
+
+
+
+
+
+
+
+
+// Responsividade
+// @media 
+
+@media(max-width: 700px){
+    img{
+        display: none;
+    }
+
+}
